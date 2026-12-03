@@ -678,12 +678,6 @@ class _MakeoverPageState extends State<MakeoverPage> {
                   ),
                 ),
                 const SizedBox(height: 8),
-                const Padding(
-                  padding: EdgeInsets.fromLTRB(16, 0, 16, 16),
-                  child: Text('精选自 CC0 图库（posewear / Shisei），可自由商用',
-                      style:
-                          TextStyle(fontSize: 12, color: AppColors.textSub)),
-                ),
               ],
             ),
           );

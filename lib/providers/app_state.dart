@@ -452,8 +452,8 @@ class AppState extends ChangeNotifier {
       for (var i = 0; i < results.length; i++) {
         final result = results[i];
         final savePath = i == 0
-            ? '$genDir$Platform.pathSeparator$id.png'
-            : '$genDir$Platform.pathSeparator${id}_${i + 1}.png';
+            ? '$genDir${Platform.pathSeparator}$id.png'
+            : '$genDir${Platform.pathSeparator}${id}_${i + 1}.png';
         if (result.bytes != null) {
           await File(savePath).writeAsBytes(result.bytes!);
         } else {

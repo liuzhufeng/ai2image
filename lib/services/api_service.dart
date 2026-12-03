@@ -308,7 +308,7 @@ class ApiService {
         }
       }
     }
-    final dst = File('$dstDir$Platform.pathSeparator$baseName.$ext');
+    final dst = File('$dstDir${Platform.pathSeparator}$baseName.$ext');
     await dst.writeAsBytes(out, flush: true);
     return dst.path;
   }
