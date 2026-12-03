@@ -1,0 +1,36 @@
+# 构建产物与安装包
+*.apk
+*.aab
+
+# 签名密钥（切勿提交）
+*.jks
+*.keystore
+key.properties
+
+# Android 本地配置（含本机 SDK 路径）
+android/local.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+*.lock
+!pubspec.lock
+
+# macOS
+.DS_Store
+
+# 日志与杂项
+*.log
+*.class
