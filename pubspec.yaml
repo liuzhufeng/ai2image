@@ -2,7 +2,7 @@ name: songguo_huitu
 description: "松果绘图 - 文生图/图生图 Android App"
 publish_to: 'none'
 
-version: 1.5.13+23
+version: 1.5.14+24
 
 environment:
   sdk: ^3.14.0

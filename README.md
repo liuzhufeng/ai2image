@@ -2,7 +2,7 @@
 
 > 一款自由接入任意 AI 图像服务的 Android 创作工作台 —— 文生图、图生图、换装写真与整套电商出图工具集于一身。厂商中立、开箱即用：只需在手机上填入任意 OpenAI 兼容接口的地址与密钥，即可获得一套完整的掌上 AI 绘图方案。
 
-![Flutter](https://img.shields.io/badge/Flutter-3.50.1-blue) ![Dart](https://img.shields.io/badge/Dart-3.14-green) ![Android](https://img.shields.io/badge/Android-arm64%20only-512BD8) ![APK](https://img.shields.io/badge/APK-24.2MB-success)
+![Flutter](https://img.shields.io/badge/Flutter-3.50.1-blue) ![Dart](https://img.shields.io/badge/Dart-3.14-green) ![Android](https://img.shields.io/badge/Android-arm64%20only-512BD8) ![APK](https://img.shields.io/badge/APK-27.2MB-success)
 
 ---
 
@@ -83,7 +83,7 @@ robocopy . E:\songguo_huitu /MIR /XD build .dart_tool .gradle .idea /NFL /NDL
 cd E:\songguo_huitu
 flutter pub get
 
-# 3. 打包 release APK（单架构 arm64，体积约 24MB）
+# 3. 打包 release APK（单架构 arm64，体积约 27MB）
 flutter build apk --release --target-platform android-arm64
 #   → 产物：build\app\outputs\flutter-apk\app-release.apk
 
@@ -99,7 +99,7 @@ flutter build apk --release --target-platform android-arm64
 
 ## 快速上手
 
-1. **安装** —— `软件包/` 目录提供已签名安装包 [`松果绘图-1.5.11-release.apk`](./软件包/松果绘图-1.5.11-release.apk)（arm64，约 26MB，签名 `CN=SongGuo Huitu`），下载后传至手机安装（首次需允许「安装未知来源」）；或按下方「打包指南」自行构建。
+1. **安装** —— `软件包/` 目录提供已签名安装包 [`松果绘图-1.5.14-release.apk`](./软件包/松果绘图-1.5.14-release.apk)（arm64，约 27MB，签名 `CN=SongGuo Huitu`），下载后传至手机安装（首次需允许「安装未知来源」）；或按下方「打包指南」自行构建。
 2. **接入服务** —— 「我的 → 模型配置 → ＋ 新增」→ 填写服务名、API 地址（OpenAI 兼容，如 `https://xxx/v1`）与密钥 →「检测模型」勾选所需生图模型 →「测试连接」→ 保存。
 3. **开始创作** —— 选择文生图 / 图生图 / 换装写真，输入提示词（可一键增强），点击开始生成。任务在后台排队执行，历史记录随时可查。
 4. **备份迁移** —— 「模型配置 → 配置备份」可导出 / 导入全部渠道配置（含密钥，请妥善保管）。

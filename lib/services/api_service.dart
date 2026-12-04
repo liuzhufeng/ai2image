@@ -111,9 +111,9 @@ class ApiService {
     }
     return Dio(BaseOptions(
       baseUrl: u,
-      connectTimeout: const Duration(seconds: 30),
-      receiveTimeout: const Duration(minutes: 10),
-      sendTimeout: const Duration(seconds: 120),
+      connectTimeout: const Duration(minutes: 1),
+      receiveTimeout: const Duration(minutes: 20),
+      sendTimeout: const Duration(minutes: 5),
       headers: {
         'Authorization': 'Bearer $apiKey',
         'Content-Type': 'application/json',
@@ -202,6 +202,16 @@ class ApiService {
         ok: false,
       );
       throw Exception(text);
+    } catch (e) {
+      // 非网络异常（参考图文件缺失/为空/损坏、组装请求失败等）：回填日志再抛出，
+      // 否则日志条目停留在 statusCode=null / responseSummary=''，导出后无法诊断。
+      await ApiCallLog.finish(
+        id: logId,
+        statusCode: null,
+        responseSummary: '失败：$e',
+        ok: false,
+      );
+      rethrow;
     }
 
     final data = resp.data;
